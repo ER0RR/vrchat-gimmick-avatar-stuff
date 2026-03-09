@@ -1,0 +1,46 @@
+Script by Zekk.dev at shop.zekk.dev. ALL RIGHTS RESERVED.
+
+TOS:
+
+PERSONAL USE LICENSE:
+
+By purchasing this product you are agreeing to be subject to the terms and conditions outlined in this TOS section:
+
+You are buying the rights to use this product in accordance with this TOS. I (known as Zekk), as the author of the product, retain full copyrights of this product. 
+
+You may not, under any circumstances, share or redistribute this product in any form. To better define this condition, here are some common examples, along with if the action is allowed or not:
+
+Share the product files/unitypackage with a person who has not purchased the files themselves from here first: Not Allowed.
+
+Upload a public or private avatar/world to VRChat that uses the product: Allowed.
+
+Include the product files with an avatar that you are selling or giving away: Not Allowed.
+
+Include the product files with an avatar/asset that you were commissioned to make by a person who has not purchased the files themselves from here first: Not Allowed.
+
+I am not responsible for any damage caused by the use of this product.
+
+You are allowed to use this product in videos and streams, given that the product files are not accessible to the public for download or use.
+
+You may not take credit for this product.
+
+These terms and conditions are subject to change at anytime without notice.
+
+Unfortunately, due to the nature of digital assets, no refunds will be accepted. 
+
+Superseding all other terms, this product in all its forms may not be used in any crypto or crypto adjacent project, or for training AI.
+
+COMMERCIAL USE LICENSE:
+
+All personal use terms apply, except:
+
+You may redistribute (sell, or give away) completed avatars with afterimages set up.
+
+You may redistribute files required for the afterimages to function (ie: the material files and clone shader).
+
+You may NOT redistribute the full package, or the actual script itself. Just the results of using the script.
+
+You must give credit on your product page, including a link specifically to: https://shop.zekk.dev
+
+If you are unsure whether your usage of this product would violate these terms, please reach out to me via the discord server above!
+Any TOS or verification inquiries from me will come via discord from: zekk.dev

@@ -1,0 +1,4 @@
+The purpose of this script is only to alert the user if their sdk is outdated due to not having VRC Constraints.
+
+This script was installed along with a Liindy asset.
+This script was created by tohruthedragon.

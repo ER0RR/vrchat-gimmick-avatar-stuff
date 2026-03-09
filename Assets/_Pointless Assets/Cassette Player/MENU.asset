@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: MENU
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: <color=#FFEF39><b>Song 7</b></color>
+    icon: {fileID: 2800000, guid: 24d971e3030fff14a8e5a25bef01fef3, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 7
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b>Song 6</b>
+    icon: {fileID: 2800000, guid: e04dd45712982e943b1d5e43e7cfa60c, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 6
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <color=#FF947C><b>Song 5</b></color>
+    icon: {fileID: 2800000, guid: 465824d923bcf714e819a4c582bb6867, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 5
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <color=#84FF8C><b>Song 4</b></color>
+    icon: {fileID: 2800000, guid: 4dbdfe1cb703384488ab037c93894bb2, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 4
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <color=#BFA5FF><b>Song 3</b></color>
+    icon: {fileID: 2800000, guid: 5141b5567ae14d74a8155c62659c0013, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 3
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <color=#FFB223><b>Song 2</b></color>
+    icon: {fileID: 2800000, guid: f88d1aa205e1a5f45b20646f087883d6, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 2
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <color=#53D3FF><b>Song 1</b></color>
+    icon: {fileID: 2800000, guid: 51924ca0bb656a349a798d9784463aef, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Music
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Cassette Player <b><color=#42FF43>Toggle</color></b>
+    icon: {fileID: 2800000, guid: 8fd5aa66f194e434fa66265a500c41b4, type: 3}
+    type: 102
+    parameter:
+      name: Cassette Player Toggle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

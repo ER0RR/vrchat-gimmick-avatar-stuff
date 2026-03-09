@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: 2H Settings
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Allow Hand Swap <b><size=90%><color=#FFFFFF>(Open hand near eachother)
+    icon: {fileID: 2800000, guid: d238acc44f305aa45913e3e3a44847d5, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/AllowSwap
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Allow Drop <b><size=90%><color=#FFFFFF>(Open both hands)
+    icon: {fileID: 2800000, guid: 95906eef932b14849bc7fb2165370033, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/AllowDrop
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Allow Reverse Grip <b><size=90%><color=#FFFFFF>(Open hand)
+    icon: {fileID: 2800000, guid: 33a4f645c61364f43ae33bdad14fb2a4, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/ReverseGripAndSpin
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Allow Spin <b><size=90%><color=#FFFFFF>(Open hand)
+    icon: {fileID: 2800000, guid: 63b3ab11c8028ca42a3510406cede1fb, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/ReverseGripAndSpin
+    value: 2
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Allow 2 Handed Grab <b><size=90%><color=#FFFFFF>(Grab handle)
+    icon: {fileID: 2800000, guid: 5c76e8141ffa5c04195601b01e23d55b, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/Allow2HandGrab
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Allow Half Swording <b><size=90%><color=#FFFFFF>(Grab blade)
+    icon: {fileID: 2800000, guid: 33199444901c1c5439841f2eb4e5cc5f, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/AllowHalfSwording
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Use Simulated Weight
+    icon: {fileID: 2800000, guid: 2ac141fc1bc8d5c46bff189e9622cf43, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SimulatedWeight
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Enable Weapon Slash
+    icon: {fileID: 2800000, guid: 766cb8ebc0df84e45bad0aca9a2cf9f3, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/WeaponSlashToggle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

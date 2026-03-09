@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: MENU
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: <b><color=#FF2D2D>ERASE ALL</color></b>
+    icon: {fileID: 2800000, guid: 75edadbb2d1611040980287e5c270f9a, type: 3}
+    type: 101
+    parameter:
+      name: Marker ERASE ALL
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: ERASER <b><color=#42FF43>Toggle</color></b> <i>(Enable Marker)</i>
+    icon: {fileID: 2800000, guid: 8a1914f2981761146bcfd8e14e32275f, type: 3}
+    type: 102
+    parameter:
+      name: Eraser
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b><color=#FF0000>R</color><color=#FF7B00>A</color><color=#FBFF00>I</color><color=#51FF00>N</color><color=#00E4FF>B</color><color=#1047FF>O</color><color=#CD00FF>W</color></b>
+    icon: {fileID: 2800000, guid: 90e0e15fc92194c48a39881b6427699e, type: 3}
+    type: 102
+    parameter:
+      name: Marker RAINBOW
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b><color=#FF2D2D>HUE</color></b>
+    icon: {fileID: 2800000, guid: 5c468a8b0d8d2354c8c08d1e8c4c354f, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 0
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Marker HUE
+    labels: []
+  - name: Marker <b><color=#42FF43>Toggle</color></b>
+    icon: {fileID: 2800000, guid: 080d16dfde659fa4bb59909718104f49, type: 3}
+    type: 102
+    parameter:
+      name: Marker
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: VacuumSubMenu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Toggle
+    icon: {fileID: 2800000, guid: 0f60f6495f6f3964ab613ff007487d78, type: 3}
+    type: 102
+    parameter:
+      name: Vacuum/Toggle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Front Part
+    icon: {fileID: 2800000, guid: c91e7574021a6cf45846c74918de9aa9, type: 3}
+    type: 102
+    parameter:
+      name: Vacuum/FrontPart
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Enable Dust <b><size=90%><color=#FFFFFF>(Peace Sign)
+    icon: {fileID: 2800000, guid: 96caf3cd065202b43ae3fa5e14a1b4a6, type: 3}
+    type: 102
+    parameter:
+      name: Vacuum/DustEnabled
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Delete All Dust
+    icon: {fileID: 2800000, guid: 9c7f3f8646ad4764ea8dd1d62e660eb9, type: 3}
+    type: 101
+    parameter:
+      name: Vacuum/DustReset
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

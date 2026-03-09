@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 329dca3bf78fcdd42b2df941673db76f, type: 3}
+  m_Name: BlendShape
+  m_EditorClassIdentifier: 
+  Clips:
+  - {fileID: 11400000, guid: 33642e81a2b967d4989aa758f6593b67, type: 2}
+  - {fileID: 11400000, guid: 086c45cd35cfd5442b8073dcec945df0, type: 2}
+  - {fileID: 11400000, guid: a0edb4975c0cfd149ac137ed2ef6cc81, type: 2}
+  - {fileID: 11400000, guid: 5393742e2fd009d44adbbc1aa07451b2, type: 2}
+  - {fileID: 11400000, guid: 4c750d4334b621147aeeae4efc85ad6c, type: 2}
+  - {fileID: 11400000, guid: 5bf141f962041214ca0e8cc175073c9c, type: 2}
+  - {fileID: 11400000, guid: d1a964597df954a49948551d8696ceb1, type: 2}
+  - {fileID: 11400000, guid: 135553d49ca289c4aa657730a6521e48, type: 2}
+  - {fileID: 11400000, guid: 1313bd471a0e558419028f4da1211985, type: 2}
+  - {fileID: 11400000, guid: 7030e8e008336e04caa1ebd18cf65b9a, type: 2}
+  - {fileID: 11400000, guid: fb93e5a9ebf77fe48acae74a3ac72141, type: 2}
+  - {fileID: 11400000, guid: 81c9cd8d56c06754f991d6091ccf13d4, type: 2}
+  - {fileID: 11400000, guid: b6bab144028ccab4c9696065858e8e21, type: 2}
+  - {fileID: 11400000, guid: f313c42c55f40ca4aa7db90e1c8f180e, type: 2}
+  - {fileID: 11400000, guid: 4c6d4697a894b7446a090a3eaca7d14c, type: 2}
+  - {fileID: 11400000, guid: c252d2cbc85ebe945a6810a59220681a, type: 2}
+  - {fileID: 11400000, guid: 079fba83a68f134468735a4e5b199a7e, type: 2}
+  - {fileID: 11400000, guid: 70768a9261fd95a4c830d3f3ea683fec, type: 2}

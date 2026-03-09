@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: 2H SpawnLocation
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Toggle
+    icon: {fileID: 2800000, guid: 8fa31a135f842124dbd02f7ae06f3916, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/Toggle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Spawn Right Hand
+    icon: {fileID: 2800000, guid: e0636b86b88b3ad4d841bdf9767b9c55, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SpawnLocation
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Spawn Left Hand
+    icon: {fileID: 2800000, guid: 3601abaae5147a74dacd9a0641835fe8, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SpawnLocation
+    value: 2
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Spawn Equip 1
+    icon: {fileID: 2800000, guid: 18face0aa364add4ab79e4805243b392, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SpawnLocation
+    value: 3
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Spawn Equip 2
+    icon: {fileID: 2800000, guid: 7516a9b2eb2b8de40845e9522f125253, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SpawnLocation
+    value: 4
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Spawn From The Sky
+    icon: {fileID: 2800000, guid: fbb9325ec9bd47b488dda0fb1a2cd16a, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/SpawnLocation
+    value: 5
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Despawn By flying into sky
+    icon: {fileID: 2800000, guid: 4838b00d0cfc0e1478961614c9287d80, type: 3}
+    type: 102
+    parameter:
+      name: 2Handed/DespawnFly
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

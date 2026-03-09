@@ -1,0 +1,28 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# VRChat SDK
+Assets/VRCSDK/Examples*/
+Assets/VRChat Examples/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio / Rider
+.vs/
+*.suo
+*.user
+*.csproj
+*.sln
+
+# JetBrains
+.idea/
